@@ -22,9 +22,10 @@ The lab is hosted on an enterprise-grade high-availability cluster, designed for
 
 | Component | Specification | Role |
 | :--- | :--- | :--- |
-| **PVE-Node1** | Dell OptiPlex 7040 | Proxmox HA Host (Wazuh Manager) |
-| **PVE-Node2** | Dell OptiPlex 7040 | Proxmox HA Host (Attack Nodes) |
-| **PVE-Node3** | Dell OptiPlex 7040 | Proxmox HA Host (Victim Nodes) |
+| **PVE-Node1** | Dell OptiPlex 7050 | Proxmox HA Host (Wazuh Manager) |
+| **PVE-Node2** | Dell OptiPlex 7050 | Proxmox HA Host (Attack Nodes) |
+| **PVE-Node3** | Dell OptiPlex 7050 | Proxmox HA Host (Victim Nodes) |
+| **PVE-Node4** | HP Elitedesk | Proxmox HA Host (Docker Host) |
 | **CPU** | Intel Core i5/i7 (Skylake) | Virtualization & Log Processing |
 | **Memory** | 16GB DDR4 RAM per Node | Distributed Cluster Memory |
 | **Storage** | 512GB SATA HDD per Node | Indexer Persistence & OS Boot |
@@ -60,9 +61,9 @@ The cluster is built on a **3-node Proxmox VE (PVE) High-Availability stack**, e
 ### **Compute Resource Mapping**
 | Node Name | Physical Host | Allocation | Primary Role |
 | :--- | :--- | :--- | :--- |
-| **pve-node1** | Dell 7040 | 4 vCPU / 16GB RAM | Wazuh Manager & Indexer |
-| **pve-node2** | Dell 7040 | 2 vCPU / 16GB RAM | RedTeam Simulation (Kali) |
-| **pve-node3** | Dell 7040 | 2 vCPU / 8GB RAM | BlueTeam Workloads (LXC) |
+| **pve-node1** | Dell 7050 | 4 vCPU / 16GB RAM | Wazuh Manager & Indexer |
+| **pve-node2** | Dell 7050 | 2 vCPU / 16GB RAM | RedTeam Simulation (Kali) |
+| **pve-node3** | Dell 7050 | 2 vCPU / 8GB RAM | BlueTeam Workloads (LXC) |
 | **pve-node4** | HP Elitedesk | 2 vCPU / 8GB RAM | Docker (LXC) |
 
 ### **Networking Stack**
