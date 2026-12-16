@@ -75,7 +75,7 @@ The cluster is built on a **3-node Proxmox VE (PVE) High-Availability stack**, e
 ## 🌐 Logical Network Segmentation (The "Wire")
 Security starts at Layer 2. This environment utilizes **VLAN-based isolation** to ensure attack traffic never touches management interfaces.
 
-* **VLAN 10 (Management):** Wazuh Manager (192.168.10.X) & Management Devices (Admin Laptop/Workstation).
+* **VLAN 10 (Management):** Wazuh Manager (10.0.10.20) & Management Devices (Admin Laptop/Workstation).
 * **VLAN 20 (BLUETEAM / Victim):** Targeted Linux LXCs - High-fidelity monitoring.
 * **VLAN 40 (REDTEAM / Isolated attack Zone):** Kali Linux VM - No egress allowed to other lab segments.
 
