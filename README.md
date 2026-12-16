@@ -60,9 +60,10 @@ The cluster is built on a **3-node Proxmox VE (PVE) High-Availability stack**, e
 ### **Compute Resource Mapping**
 | Node Name | Physical Host | Allocation | Primary Role |
 | :--- | :--- | :--- | :--- |
-| **pve-node1** | Dell 7040 | 4 vCPU / 8GB RAM | Wazuh Manager & Indexer |
-| **pve-node2** | Dell 7040 | 2 vCPU / 4GB RAM | RedTeam Simulation (Kali) |
-| **pve-node3** | Dell 7040 | 2 vCPU / 2GB RAM | BlueTeam Workloads (LXC) |
+| **pve-node1** | Dell 7040 | 4 vCPU / 16GB RAM | Wazuh Manager & Indexer |
+| **pve-node2** | Dell 7040 | 2 vCPU / 16GB RAM | RedTeam Simulation (Kali) |
+| **pve-node3** | Dell 7040 | 2 vCPU / 8GB RAM | BlueTeam Workloads (LXC) |
+| **pve-node4** | HP Elitedesk | 2 vCPU / 8GB RAM | Docker (LXC) |
 
 ### **Networking Stack**
 * **Core Gateway:** TP-Link ER7206 Wired VPN Router handling inter-VLAN routing and hardware-level firewalling.
